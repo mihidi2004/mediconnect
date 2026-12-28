@@ -1,17 +1,58 @@
-# mediconnect1
 
-A new Flutter project.
+# MediConnect – Healthcare Appointment App
 
-## Getting Started
+## Project Overview
+MediConnect is a cross-platform healthcare appointment application developed using Flutter and Dart. It helps users access doctor information and manage their medical appointments through a simple and user-friendly interface.
 
-This project is a starting point for a Flutter application.
+## Main Features
+- User Registration
+- User Login
+- Home Screen
+- Doctor Details
+- Doctor Categories
+- Appointment Booking
+- My Appointments
+- User Profile Management
+- Notifications
+- Health Tips
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
+- Flutter
+- Dart
+- SQLite Database
+- Android Studio
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Supported Platforms
+- Android
+- Web
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Database
+MediConnect uses SQLite for storing and managing user information, appointment details, and notifications.
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   git clone https://github.com/mihidi2004/mediconnect.git
+
+2. Open the project folder:
+
+   cd mediconnect
+
+3. Install dependencies:
+
+   flutter pub get
+
+4. Run the application:
+
+   flutter run
+
+## Web Application
+
+To run the web version:
+
+   flutter run -d chrome
+
+## Developer
+MediConnect – Mobile Application Development Project
+
